@@ -17,8 +17,8 @@ An aspiring **Infrastructure Engineer (基础设施工程师)** based in Yantai,
 
 * **Windows & Desktop Support**: Deep tweaking, optimization, system deployment, and hardware/PC troubleshooting.
 * **AI Empowerment**: Leveraging AI tools and prompt engineering to accelerate learning, troubleshooting, and daily efficiency.
-* **Network & Infrastructure**: Basic proxy setup, tunneling, and local network optimization (Sing-box / Hysteria 2).
-* **Language**: Mastering Japanese (Gojuon/五十音図), preparing for the upcoming challenge at Japan Electronics College.
+* **Network & Infrastructure**: Basic proxy setup, tunneling, and local network optimization .
+* **Language**: Mastering Japanese , preparing for the upcoming challenge at Japan Electronics College.
 
 ---
 
@@ -28,7 +28,6 @@ An aspiring **Infrastructure Engineer (基础设施工程师)** based in Yantai,
 {
   "username": "pwnnya",
   "identity_query": "Pwn + Nya",
-  "core_interests": ["Infrastructure Engineering", "PC Repair", "Windows Customization", "AI Tools"],
-  "target": "Japan Electronics College (日本電子専門学校)",
+  "core_interests": ["Infrastructure Engineering", "PC Repair", "Windows Customization", "AI Tools"]
   "current_environment": "Windows 11 IoT Enterprise LTSC"
 }
