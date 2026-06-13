@@ -1,6 +1,6 @@
-# 👋 Hello World, I'm PwnNya (洞猫)
+# Hello World, I'm PwnNya 洞猫
 
-An aspiring **Infrastructure Engineer (基础设施工程师)** based in Yantai, China, preparing for a future technical journey to Tokyo, Japan.
+An aspiring **Infrastructure Engineer** based in Yantai, China, preparing for a future technical journey to Tokyo, Japan.
 
 ---
 
@@ -18,8 +18,6 @@ An aspiring **Infrastructure Engineer (基础设施工程师)** based in Yantai,
 * **Windows & Desktop Support**: Deep tweaking, optimization, system deployment, and hardware/PC troubleshooting.
 * **AI Empowerment**: Leveraging AI tools and prompt engineering to accelerate learning, troubleshooting, and daily efficiency.
 * **Network & Infrastructure**: Basic proxy setup, tunneling, and local network optimization .
-* **Language**: Mastering Japanese , preparing for the upcoming challenge at Japan Electronics College.
-
 ---
 
 ### 📈 System Status Overview
